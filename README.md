@@ -5,7 +5,7 @@
   <br />
 
   <h1>
-    <img src="./assets/nino-wiggle.gif" alt="Nino Wiggle" width="52" align="center" />
+    <img src="./assets/nino-headpats.gif" alt="Nino Headpats" width="52" align="center" />
     &nbsp; stefanutz0
   </h1>
 
@@ -72,7 +72,7 @@
 
 <div align="center">
   <h3>
-    <img src="./assets/tqq-chibi-1.gif" alt="Miku Vibing" width="44" align="center" />
+    <img src="./assets/miku-vibing.gif" alt="Miku Vibing" width="44" align="center" />
     &nbsp; Core Stack
   </h3>
   <br />
@@ -98,9 +98,15 @@
 ---
 
 <div align="center">
-  <img src="./assets/nino-sleepy.gif" alt="Sleepy Nino" width="82" align="bottom" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="./assets/tqq-chibi-2.gif" alt="Yotsuba Dancing" width="96" align="bottom" />
+  <img src="./assets/ichika.gif" alt="Ichika" width="64" />
+  &nbsp;&nbsp;
+  <img src="./assets/nino.gif" alt="Nino" width="64" />
+  &nbsp;&nbsp;
+  <img src="./assets/miku.gif" alt="Miku" width="64" />
+  &nbsp;&nbsp;
+  <img src="./assets/yotsuba.gif" alt="Yotsuba" width="64" />
+  &nbsp;&nbsp;
+  <img src="./assets/itsuki.gif" alt="Itsuki" width="64" />
   <br />
   <br />
   <sub>
