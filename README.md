@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.gif" alt="Stefan — stefanutz0 / stefvfx" width="100%" />
+  <img src="./assets/banner.gif" alt="stefanutz0 / stefvfx" width="100%" />
 
   <br />
   <br />
@@ -12,7 +12,7 @@
 
   <p>
     Just a guy running The Quints' Hideout, building custom Discord bots, and tinkering with random side projects.<br />
-    <sub>Most of my stuff lives in private repos — usually coding late at night for the fun of it.</sub>
+    <sub>Usually up late tinkering with code, server ideas, and whatever catches my interest.</sub>
   </p>
 
   <br />
@@ -68,7 +68,10 @@
 <br />
 
 <div align="center">
-  <h3>Core Stack</h3>
+  <h3>
+    <img src="./assets/tqq-chibi-1.gif" alt="Miku Vibing" width="44" align="center" />
+    &nbsp; Core Stack
+  </h3>
   <br />
   <img src="https://skillicons.dev/icons?i=ts,js,nodejs,discordjs,py,mysql,html,css,git,vscode&theme=dark" alt="TypeScript, JavaScript, Node.js, Discord.js, Python, MySQL, HTML5, CSS3, Git, VS Code" />
   <br />
@@ -92,6 +95,9 @@
 ---
 
 <div align="center">
+  <img src="./assets/tqq-chibi-2.gif" alt="Yotsuba Dancing" width="110" />
+  <br />
+  <br />
   <sub>
     🦋 &nbsp; <code>#FFB7C5</code> · <code>#E642F5</code> · <code>#6EC1E4</code> · <code>#7ED957</code> · <code>#FF5C5C</code> &nbsp; · &nbsp; <i>five parts, one craft</i>
   </sub>
