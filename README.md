@@ -4,10 +4,7 @@
   <br />
   <br />
 
-  <h1>
-    <img src="./assets/nino-headpats.gif" alt="Nino Headpats" width="52" align="center" />
-    &nbsp; stefanutz0
-  </h1>
+  <h1>stefanutz0</h1>
 
   <p>
     <code>stefvfx</code> &nbsp;·&nbsp; Bot Developer &amp; Community Owner
@@ -71,10 +68,7 @@
 <br />
 
 <div align="center">
-  <h3>
-    <img src="./assets/miku-vibing.gif" alt="Miku Vibing" width="44" align="center" />
-    &nbsp; Core Stack
-  </h3>
+  <h3>Core Stack</h3>
   <br />
   <img src="https://skillicons.dev/icons?i=ts,js,nodejs,discordjs,py,mysql,html,css,git,vscode&theme=dark" alt="TypeScript, JavaScript, Node.js, Discord.js, Python, MySQL, HTML5, CSS3, Git, VS Code" />
   <br />
@@ -98,15 +92,15 @@
 ---
 
 <div align="center">
-  <img src="./assets/ichika.gif" alt="Ichika" width="64" />
-  &nbsp;&nbsp;
-  <img src="./assets/nino.gif" alt="Nino" width="64" />
-  &nbsp;&nbsp;
-  <img src="./assets/miku.gif" alt="Miku" width="64" />
-  &nbsp;&nbsp;
-  <img src="./assets/yotsuba.gif" alt="Yotsuba" width="64" />
-  &nbsp;&nbsp;
-  <img src="./assets/itsuki.gif" alt="Itsuki" width="64" />
+  <img src="./assets/ichika.gif" alt="Ichika" height="84" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="./assets/nino.gif" alt="Nino" height="84" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="./assets/miku.gif" alt="Miku" height="84" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="./assets/yotsuba.gif" alt="Yotsuba" height="84" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="./assets/itsuki.gif" alt="Itsuki" height="84" />
   <br />
   <br />
   <sub>
