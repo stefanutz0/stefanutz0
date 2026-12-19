@@ -4,10 +4,10 @@
   <br />
   <br />
 
-  <h1>Stefan</h1>
+  <h1>stefanutz0</h1>
 
   <p>
-    <code>stefanutz0</code> &nbsp;·&nbsp; <code>stefvfx</code> &nbsp;·&nbsp; Developer &amp; VFX Creator
+    <code>stefvfx</code> &nbsp;·&nbsp; Developer &amp; VFX Creator
   </p>
 
   <p>
