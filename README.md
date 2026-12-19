@@ -4,7 +4,10 @@
   <br />
   <br />
 
-  <h1>stefanutz0</h1>
+  <h1>
+    <img src="./assets/nino-wiggle.gif" alt="Nino Wiggle" width="52" align="center" />
+    &nbsp; stefanutz0
+  </h1>
 
   <p>
     <code>stefvfx</code> &nbsp;·&nbsp; Bot Developer &amp; Community Owner
@@ -95,7 +98,9 @@
 ---
 
 <div align="center">
-  <img src="./assets/tqq-chibi-2.gif" alt="Yotsuba Dancing" width="110" />
+  <img src="./assets/nino-sleepy.gif" alt="Sleepy Nino" width="82" align="bottom" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="./assets/tqq-chibi-2.gif" alt="Yotsuba Dancing" width="96" align="bottom" />
   <br />
   <br />
   <sub>
