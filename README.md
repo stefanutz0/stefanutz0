@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.png" alt="Stefan — stefanutz0 / stefvfx" width="100%" />
+  <img src="./assets/banner.gif" alt="Stefan — stefanutz0 / stefvfx" width="100%" />
 
   <br />
   <br />
@@ -7,12 +7,12 @@
   <h1>stefanutz0</h1>
 
   <p>
-    <code>stefvfx</code> &nbsp;·&nbsp; Developer &amp; VFX Creator
+    <code>stefvfx</code> &nbsp;·&nbsp; Bot Developer &amp; Community Owner
   </p>
 
   <p>
-    Building fast Discord systems, web dashboards, and clean visual experiences.<br />
-    <sub>Most of my work lives in private repos — always shipping, rarely idle.</sub>
+    Just a guy running The Quints' Hideout, building custom Discord bots, and tinkering with random side projects.<br />
+    <sub>Most of my stuff lives in private repos — usually coding late at night for the fun of it.</sub>
   </p>
 
   <br />
@@ -38,26 +38,26 @@
   <table>
     <tr>
       <td width="33%" align="center" valign="top">
-        <h3>Discord Systems</h3>
+        <h3>Discord Bots</h3>
         <p>
           <sub>
-            Custom bots, interactive Components V2 UIs, music pipelines, and community automation built for scale.
+            Custom bots, interactive UIs, music &amp; gacha systems, and whatever fun features the server needs next.
           </sub>
         </p>
       </td>
       <td width="33%" align="center" valign="top">
-        <h3>Backend &amp; Web</h3>
+        <h3>Web &amp; Databases</h3>
         <p>
           <sub>
-            TypeScript, JavaScript &amp; Node.js apps, relational MySQL databases, and custom web dashboards.
+            TypeScript, JavaScript &amp; Node.js apps, MySQL databases, and clean web tools that tie everything together.
           </sub>
         </p>
       </td>
       <td width="33%" align="center" valign="top">
-        <h3>Visuals &amp; VFX</h3>
+        <h3>Community &amp; Projects</h3>
         <p>
           <sub>
-            Motion design, edits, and custom SVG/GIF card rendering with an eye for clean presentation.
+            Running discord.gg/tqq, self-hosting my own bots, and experimenting with random ideas whenever inspiration hits.
           </sub>
         </p>
       </td>
