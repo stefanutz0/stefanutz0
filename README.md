@@ -7,12 +7,12 @@
   <h1>stefanutz0</h1>
 
   <p>
-    <code>stefvfx</code> &nbsp;·&nbsp; Bot Developer &amp; Community Owner
+    <code>stefvfx</code> &nbsp;·&nbsp; Developer &amp; Builder
   </p>
 
   <p>
-    Just a guy running The Quints' Hideout, building custom Discord bots, and tinkering with random side projects.<br />
-    <sub>Usually up late tinkering with code, server ideas, and whatever catches my interest.</sub>
+    Just a guy building custom Discord bots, web tools, and tinkering with random side projects.<br />
+    <sub>Usually up late writing code, experimenting with new ideas, and shipping whatever catches my interest.</sub>
   </p>
 
   <br />
@@ -41,7 +41,7 @@
         <h3>Discord Bots</h3>
         <p>
           <sub>
-            Custom bots, interactive UIs, music &amp; gacha systems, and whatever fun features the server needs next.
+            Custom bots, interactive UIs, music &amp; gacha systems, and fun automation features.
           </sub>
         </p>
       </td>
@@ -54,10 +54,10 @@
         </p>
       </td>
       <td width="33%" align="center" valign="top">
-        <h3>Community &amp; Projects</h3>
+        <h3>Projects &amp; Hosting</h3>
         <p>
           <sub>
-            Running discord.gg/tqq, self-hosting my own bots, and experimenting with random ideas whenever inspiration hits.
+            Self-hosting my own services, tinkering with APIs, and experimenting with random ideas whenever inspiration hits.
           </sub>
         </p>
       </td>
