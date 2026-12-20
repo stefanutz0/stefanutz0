@@ -18,13 +18,9 @@
   <br />
 
   <p>
-    <a href="https://discord.gg/tqq">
-      <img src="https://img.shields.io/badge/Discord-%2Ftqq-181825?style=for-the-badge&logo=discord&logoColor=E642F5&labelColor=11111B" alt="Discord /tqq" />
-    </a>
+    <a href="https://discord.gg/tqq"><img src="https://img.shields.io/badge/Discord-%2Ftqq-181825?style=for-the-badge&logo=discord&logoColor=E642F5&labelColor=11111B" alt="Discord /tqq" /></a>
     &nbsp;
-    <a href="https://guns.lol/stefvfx">
-      <img src="https://img.shields.io/badge/Links-stefvfx-181825?style=for-the-badge&logo=linktree&logoColor=F5C2E7&labelColor=11111B" alt="guns.lol/stefvfx" />
-    </a>
+    <a href="https://guns.lol/stefvfx"><img src="https://img.shields.io/badge/Links-stefvfx-181825?style=for-the-badge&logo=linktree&logoColor=F5C2E7&labelColor=11111B" alt="guns.lol/stefvfx" /></a>
   </p>
 </div>
 
