@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.gif" alt="stefanutz0 / stefvfx" width="100%" />
+  <img src="./assets/nino-banner.gif" alt="stefanutz0 / stefvfx" width="100%" />
 
   <br />
   <br />
